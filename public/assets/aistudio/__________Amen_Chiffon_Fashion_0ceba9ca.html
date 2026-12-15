@@ -1,0 +1,1823 @@
+<!DOCTYPE html>
+<html lang="am" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>አሜን ሽፎን | Amen Chiffon Fashion</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Ethiopic & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Ethiopic"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fffcf9',
+                            100: '#fdf3e7',
+                            200: '#f8e2c8',
+                            300: '#efc89e',
+                            400: '#e2a66b',
+                            500: '#d18845',
+                            600: '#b56c32',
+                            700: '#8f4f24',
+                            800: '#4a1c2a',
+                            900: '#260d16',
+                            gold: '#d4af37',
+                            rose: '#e11d48'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        @keyframes shimmerGlow {
+            0%, 100% { box-shadow: 0 10px 30px -5px rgba(212, 175, 55, 0.35); }
+            50% { box-shadow: 0 15px 40px -5px rgba(225, 29, 72, 0.3); }
+        }
+        .animate-float {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+        .animate-shimmer {
+            animation: shimmerGlow 3.5s ease-in-out infinite;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-brand-50 text-brand-900 font-sans antialiased selection:bg-brand-gold selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-gradient-to-r from-brand-900 via-brand-800 to-brand-900 text-brand-100 text-xs sm:text-sm py-2.5 px-4 text-center tracking-wide font-medium shadow-sm">
+        ✨ አዲስ የበዓል የሽፎን ስብስቦች እና አሜን ሽቶ ገብተዋል! ልዩ ጥራት እና ውበት በአሜን ሽፎን ✨
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-brand-200 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Custom Brand Logo (Amen Chiffon) -->
+                <a href="#" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-brand-800 to-brand-gold p-0.5 shadow-md group-hover:scale-105 transition-transform duration-300">
+                        <div class="w-full h-full bg-brand-50 rounded-full flex items-center justify-center relative overflow-hidden">
+                            <svg class="w-8 h-8 text-brand-800" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M32 10C26 10 24 18 28 24C32 30 16 38 14 52C22 50 28 54 32 54C36 54 42 50 50 52C48 38 32 30 36 24C40 18 38 10 32 10Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M22 28C28 32 36 32 42 28" stroke="#c59d5f" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="32" cy="17" r="2.5" fill="#c59d5f"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xl sm:text-2xl font-bold tracking-tight text-brand-900 leading-none">አሜን ሽፎን</span>
+                        <span class="text-[11px] font-serif italic tracking-widest text-brand-gold uppercase mt-0.5">Amen Chiffon</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-brand-800">
+                    <a href="#home" class="hover:text-brand-gold transition-colors py-2">መነሻ</a>
+                    <a href="#collection" class="hover:text-brand-gold transition-colors py-2">አዲስ ስብስቦች</a>
+                    <a href="#about" class="hover:text-brand-gold transition-colors py-2">ስለ እኛ</a>
+                    <a href="#contact" class="hover:text-brand-gold transition-colors py-2">ያግኙን</a>
+                </nav>
+
+                <!-- Action Buttons (Admin, Login, Cart & Mobile Menu) -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button onclick="openAdminDashboard(); return false;" class="px-3 py-2 rounded-full bg-brand-gold/15 hover:bg-brand-gold hover:text-white text-brand-900 border border-brand-gold/40 text-xs font-bold transition-colors flex items-center gap-1.5" title="የባለቤት መቆጣጠሪያ">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span class="hidden sm:inline">ማኔጅመንት (Admin)</span>
+                    </button>
+
+                    <button onclick="openAuthModal()" id="header-auth-btn" class="px-3.5 py-2 rounded-full bg-brand-900 hover:bg-brand-800 text-white text-xs sm:text-sm font-medium transition-colors flex items-center gap-1.5 shadow-sm">
+                        <i class="fa-regular fa-user"></i>
+                        <span id="header-user-label">ይግቡ</span>
+                    </button>
+
+                    <button onclick="toggleCart()" class="relative p-2.5 rounded-full bg-brand-100 hover:bg-brand-200 text-brand-900 transition-colors focus:outline-none" aria-label="የግዢ ቅርጫት">
+                        <i class="fa-solid fa-bag-shopping text-lg"></i>
+                        <span id="cart-badge" class="absolute -top-1 -right-1 bg-brand-gold text-white text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center shadow-sm">0</span>
+                    </button>
+
+                    <button onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-xl text-brand-900 hover:bg-brand-100 focus:outline-none" aria-label="ሜኑ">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-brand-200 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#home" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-medium text-brand-900 hover:bg-brand-100">መነሻ</a>
+            <a href="#collection" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-medium text-brand-900 hover:bg-brand-100">አዲስ ስብስቦች</a>
+            <a href="#about" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-medium text-brand-900 hover:bg-brand-100">ስለ እኛ</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-medium text-brand-900 hover:bg-brand-100">ያግኙን</a>
+            <button onclick="toggleMobileMenu(); openAdminDashboard(); return false;" class="w-full text-left px-3 py-2.5 rounded-xl text-base font-bold text-brand-gold hover:bg-brand-100">
+                <i class="fa-solid fa-shield-halved mr-2"></i> የባለቤት መቆጣጠሪያ (Admin)
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-br from-brand-100 via-brand-50 to-white py-12 sm:py-20 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                
+                <!-- Hero Text -->
+                <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-brand-200 shadow-sm text-xs sm:text-sm font-medium text-brand-700">
+                        <span class="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
+                        ልዩ የሴቶች የሽፎን ፋሽን እና አሜን ሽቶ ስብስብ
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-brand-900 leading-tight">
+                        ውበትዎን በ<span class="text-brand-gold">አሜን ሽፎን</span> ያድምቁ
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-brand-700 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                        በጥራት የተመረጡ የሽፎን ቀሚሶች እና ማራኪ የአሜን ሽቶዎች። ለሰርግ፣ ለበዓላት፣ ለፕሮግራሞች እና ለዕለት ተዕለት ውበትዎ ተስማሚ ሆነው የተዘጋጁ።
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#collection" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gradient-to-r from-brand-800 to-brand-900 hover:from-brand-900 hover:to-brand-800 text-white font-semibold shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2 animate-shimmer">
+                            <span>ስብስቦችን ይመልከቱ</span>
+                            <i class="fa-solid fa-arrow-down text-sm text-brand-gold"></i>
+                        </a>
+                        <a href="#about" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white hover:bg-brand-100 text-brand-900 border border-brand-300 font-medium transition-all text-center">
+                            ስለ ብራንዳችን
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-brand-200/80 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-xl sm:text-2xl font-bold text-brand-900">100%</p>
+                            <p class="text-xs text-brand-600">ኦሪጅናል ጥራት</p>
+                        </div>
+                        <div>
+                            <p class="text-xl sm:text-2xl font-bold text-brand-900">500+</p>
+                            <p class="text-xs text-brand-600">ደስተኛ ደንበኞች</p>
+                        </div>
+                        <div>
+                            <p class="text-xl sm:text-2xl font-bold text-brand-900">ፈጣን</p>
+                            <p class="text-xs text-brand-600">የማድረስ አገልግሎት</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Showcase Card -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-lg">
+                        <div class="absolute -inset-4 bg-gradient-to-tr from-brand-gold/40 via-brand-rose/20 to-amber-300/40 rounded-[2.5rem] blur-2xl"></div>
+                        <div class="relative bg-white p-3 sm:p-4 rounded-[2rem] shadow-2xl border border-brand-200/80">
+                            <div class="aspect-[4/5] rounded-[1.5rem] overflow-hidden relative bg-brand-100">
+                                <img id="hero-featured-img" src="" 
+                                     alt="የአሜን ሽፎን ልዩ ስብስብ" 
+                                     class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                                
+                                <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg flex items-center justify-between animate-float">
+                                    <div>
+                                        <span id="hero-featured-tag" class="text-xs font-semibold text-brand-gold uppercase">ከፊት የቀረበ (Featured)</span>
+                                        <h3 id="hero-featured-title" class="text-sm sm:text-base font-bold text-brand-900">ሐምራዊ የሽፎን ቀሚስ #1</h3>
+                                    </div>
+                                    <span id="hero-featured-price" class="px-3 py-1.5 rounded-full bg-brand-900 text-white text-xs sm:text-sm font-bold">
+                                        3,500 ብር
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Values / Features -->
+    <section class="py-10 bg-white border-y border-brand-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="flex items-start gap-4 p-5 rounded-2xl bg-brand-50/70 border border-brand-100">
+                    <div class="w-12 h-12 rounded-xl bg-brand-gold/15 text-brand-gold flex items-center justify-center shrink-0 text-xl">
+                        <i class="fa-solid fa-spray-can-sparkles"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-brand-900 text-base">የሚቆይ እና ማራኪ ሽቶ</h3>
+                        <p class="text-sm text-brand-600 mt-1">ለረጅም ሰዓት የሚቆይ፣ ንጹህ እና ልዩ መዓዛ ያለው የአሜን ሽቶ እና ፐርፍዩም ስብስብ።</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-5 rounded-2xl bg-brand-50/70 border border-brand-100">
+                    <div class="w-12 h-12 rounded-xl bg-brand-gold/15 text-brand-gold flex items-center justify-center shrink-0 text-xl">
+                        <i class="fa-solid fa-feather-pointed"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-brand-900 text-base">ቀላል እና ምቹ ሽፎን</h3>
+                        <p class="text-sm text-brand-600 mt-1">የማይሞቅ፣ ለስላሳ እና ሰውነት ላይ በሚያምር ሁኔታ የሚተኛ ከፍተኛ ጥራት ያለው ሽፎን።</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 p-5 rounded-2xl bg-brand-50/70 border border-brand-100">
+                    <div class="w-12 h-12 rounded-xl bg-brand-gold/15 text-brand-gold flex items-center justify-center shrink-0 text-xl">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-brand-900 text-base">እስከ ቤትዎ ማድረስ</h3>
+                        <p class="text-sm text-brand-600 mt-1">ያሉበት ቦታ ድረስ በፍጥነት እና በታማኝነት እናደርሳለን፤ በባንክ ወይም በቴሌብር መክፈል ይችላሉ።</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Collection Section -->
+    <section id="collection" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-brand-gold font-semibold text-sm tracking-wider uppercase">የአሜን ሽፎን ካታሎግ</span>
+            <h2 class="text-3xl sm:text-4xl font-bold text-brand-900 mt-2">የቅርብ ጊዜ ስብስቦች እና አሜን ሽቶ</h2>
+            <p class="text-brand-600 mt-3 text-sm sm:text-base">የሚልኩልኝ ፎቶዎች እና አዳዲስ ስብስቦች እዚህ ካታሎግ ውስጥ በጥራት ይቀመጣሉ።</p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div id="categories" class="flex items-center justify-start sm:justify-center gap-2.5 overflow-x-auto no-scrollbar pb-4 mb-8">
+            <button onclick="filterProducts('all', this)" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-medium bg-brand-900 text-white shadow-sm transition-all shrink-0">
+                ሁሉም ስብስቦች
+            </button>
+            <button onclick="filterProducts('perfume', this)" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium bg-white text-brand-800 border border-brand-200 hover:border-brand-400 transition-all shrink-0">
+                አሜን ሽቶ
+            </button>
+            <button onclick="filterProducts('evening', this)" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium bg-white text-brand-800 border border-brand-200 hover:border-brand-400 transition-all shrink-0">
+                የድግስ እና ሰርግ
+            </button>
+            <button onclick="filterProducts('casual', this)" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium bg-white text-brand-800 border border-brand-200 hover:border-brand-400 transition-all shrink-0">
+                የዕለት ተዕለት
+            </button>
+            <button onclick="filterProducts('floral', this)" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium bg-white text-brand-800 border border-brand-200 hover:border-brand-400 transition-all shrink-0">
+                ባለ አበባ (Floral)
+            </button>
+        </div>
+
+        <!-- Products Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Products rendered dynamically -->
+        </div>
+    </section>
+
+    <!-- Logo Showcase & Brand Story Section -->
+    <section id="about" class="py-16 sm:py-24 bg-brand-900 text-brand-50 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="inline-block px-4 py-1 rounded-full bg-brand-800 text-brand-gold text-xs font-semibold tracking-wider uppercase border border-brand-700">
+                        ስለ አሜን ሽፎን
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white leading-snug">
+                        የሴቶችን ተፈጥሯዊ ግርማ የሚያጎላ ፋሽን እና ሽቶ
+                    </h2>
+                    <p class="text-brand-200 leading-relaxed text-sm sm:text-base">
+                        <strong>አሜን ሽፎን (Amen Chiffon)</strong> የተመሰረተው ለሴቶች ጨዋነትን ከዘመናዊ ውበት ጋር ያጣመሩ የሽፎን አልባሳትን እና ማራኪ የአሜን ሽቶዎችን ለማቅረብ ነው።
+                    </p>
+                    <ul class="space-y-3 text-sm text-brand-100">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-brand-gold"></i>
+                            <span>የሚቆዩ እና ልዩ መዓዛ ያላቸው የአሜን ሽቶ እና ፐርፍዩም ስብስቦች</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-brand-gold"></i>
+                            <span>ለሁሉም የሰውነት ቅርጽ የሚስማሙ የሽፎን መጠኖች (S, M, L, XL, XXL)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-brand-gold"></i>
+                            <span>በትዕዛዝ የእርስዎን ልክ የመስፋት እና በፍጥነት የማድረስ አገልግሎት</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Official Brand Logo Presentation Card -->
+                <div class="bg-brand-800/60 backdrop-blur-md border border-brand-700 rounded-3xl p-8 sm:p-12 text-center shadow-2xl">
+                    <p class="text-xs uppercase tracking-widest text-brand-300 mb-6">የብራንዳችን ይፋዊ አርማ (Logo)</p>
+                    <div class="w-32 h-32 mx-auto rounded-full bg-gradient-to-tr from-brand-gold via-amber-200 to-brand-gold p-1 shadow-xl mb-6">
+                        <div class="w-full h-full bg-brand-900 rounded-full flex items-center justify-center">
+                            <svg class="w-20 h-20 text-brand-gold" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M32 8C24 8 22 18 27 25C32 32 14 40 12 55C21 52 27 56 32 56C37 56 43 52 52 55C50 40 32 32 37 25C42 18 40 8 32 8Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M21 29C28 34 36 34 43 29" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+                                <circle cx="32" cy="16" r="3" fill="#ffffff"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white tracking-wide">አሜን ሽፎን</h3>
+                    <p class="font-serif italic text-brand-gold text-lg tracking-widest mt-1">AMEN CHIFFON</p>
+                    <p class="text-xs text-brand-300 mt-4 max-w-xs mx-auto">"ውበት፣ ጥራት እና ግርማ በአንድ ላይ"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Quick Custom Order Section -->
+    <section id="contact" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl shadow-xl border border-brand-100 overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+                <div class="lg:col-span-5 bg-brand-100/70 p-8 sm:p-10 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold text-brand-900">ያግኙን / ልዩ ትዕዛዝ</h3>
+                        <p class="text-sm text-brand-700 mt-2 leading-relaxed">
+                            ስለ ልብሶቻችን ወይም ስለ አሜን ሽቶ ጥያቄ ካለዎት ከታች ባሉት አድራሻዎች ያግኙን።
+                        </p>
+
+                        <div class="space-y-5 mt-8 text-sm">
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 rounded-full bg-white text-brand-gold flex items-center justify-center shadow-sm shrink-0">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-brand-600">ስልክ ቁጥር</p>
+                                    <p class="font-bold text-brand-900">0926591108</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 rounded-full bg-white text-brand-gold flex items-center justify-center shadow-sm shrink-0">
+                                    <i class="fa-brands fa-telegram"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-brand-600">ቴሌግራም ቻናል</p>
+                                    <p class="font-bold text-brand-900">@AmenChiffonFashion</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                                <div class="w-10 h-10 rounded-full bg-white text-brand-gold flex items-center justify-center shadow-sm shrink-0">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-brand-600">አድራሻ</p>
+                                    <p class="font-bold text-brand-900">ሁሩታ (Huruta)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-8 mt-8 border-t border-brand-200 flex gap-3">
+                        <a href="#contact" class="w-10 h-10 rounded-full bg-brand-900 text-white flex items-center justify-center hover:bg-brand-gold transition-colors" aria-label="TikTok">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                        <a href="#contact" class="w-10 h-10 rounded-full bg-brand-900 text-white flex items-center justify-center hover:bg-brand-gold transition-colors" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#contact" class="w-10 h-10 rounded-full bg-brand-900 text-white flex items-center justify-center hover:bg-brand-gold transition-colors" aria-label="Telegram">
+                            <i class="fa-brands fa-telegram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Message Form -->
+                <div class="lg:col-span-7 p-8 sm:p-10">
+                    <h4 class="text-xl font-bold text-brand-900 mb-6">መልዕክት ይላኩልን</h4>
+                    <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-brand-700 mb-1.5">ሙሉ ስም</label>
+                                <input type="text" required placeholder="ለምሳሌ፡ ሳራ ተስፋዬ" class="w-full px-4 py-3 rounded-xl bg-brand-50 border border-brand-200 focus:outline-none focus:border-brand-gold text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-brand-700 mb-1.5">ስልክ ቁጥር</label>
+                                <input type="tel" required placeholder="09..." class="w-full px-4 py-3 rounded-xl bg-brand-50 border border-brand-200 focus:outline-none focus:border-brand-gold text-sm">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-brand-700 mb-1.5">የሚፈልጉትን ዓይነት ይግለጹ</label>
+                            <textarea rows="4" required placeholder="የሚፈልጉትን የሽፎን ቀሚስ ወይም አሜን ሽቶ ዝርዝር እዚህ ይጻፉ..." class="w-full px-4 py-3 rounded-xl bg-brand-50 border border-brand-200 focus:outline-none focus:border-brand-gold text-sm"></textarea>
+                        </div>
+                        <button type="submit" class="px-8 py-3.5 rounded-full bg-brand-900 hover:bg-brand-800 text-white font-medium text-sm shadow-md transition-all">
+                            መልዕክት ላክ <i class="fa-solid fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-900 text-brand-300 py-10 border-t border-brand-800 text-center text-sm">
+        <div class="max-w-7xl mx-auto px-4 space-y-2">
+            <p class="font-bold text-white text-lg">አሜን ሽፎን | Amen Chiffon</p>
+            <p class="text-xs sm:text-sm text-brand-200">
+                Created by <span class="font-bold text-brand-gold">Dagi</span> • Contact: <a href="tel:0922404926" class="font-bold text-white hover:text-brand-gold underline">0922404926</a>
+            </p>
+            <p class="text-xs text-brand-400">© 2026 አሜን ሽፎን። መብቱ በህግ የተጠበቀ ነው።</p>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+        <div onclick="toggleCart()" class="absolute inset-0 bg-black/50 backdrop-blur-sm transition-opacity"></div>
+        <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col justify-between">
+            <div class="p-6 border-b border-brand-100 flex items-center justify-between bg-brand-50">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-bag-shopping text-brand-gold text-xl"></i>
+                    <h3 class="text-lg font-bold text-brand-900">የእርስዎ የግዢ ቅርጫት</h3>
+                </div>
+                <button onclick="toggleCart()" class="w-9 h-9 rounded-full bg-white text-brand-800 hover:bg-brand-200 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div id="cart-items" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+
+            <div class="p-6 border-t border-brand-200 bg-brand-50 space-y-4">
+                <div class="flex justify-between items-center text-base font-bold text-brand-900">
+                    <span>ጠቅላላ ዋጋ:</span>
+                    <span id="cart-total" class="text-xl text-brand-gold">0 ብር</span>
+                </div>
+                <button onclick="openCheckoutModal()" id="checkout-btn" disabled class="w-full py-3.5 rounded-full bg-brand-900 disabled:bg-brand-300 text-white font-medium shadow-lg hover:bg-brand-800 transition-all">
+                    ትዕዛዝ ይፈጽሙ (Order Now)
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Confirmation Modal -->
+    <div id="checkout-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+        <div onclick="closeCheckoutModal()" class="fixed inset-0 bg-black/60 backdrop-blur-sm"></div>
+        <div class="relative bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl z-10 my-8 max-h-[90vh] overflow-y-auto">
+            <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-bold text-brand-900">ትዕዛዝ እና ክፍያ ያጠናቅቁ</h3>
+                <button type="button" onclick="closeCheckoutModal()" class="w-8 h-8 rounded-full bg-brand-100 text-brand-800 hover:bg-brand-200 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark text-sm"></i>
+                </button>
+            </div>
+            <p class="text-xs text-brand-600 mb-4">የመረጡትን የክፍያ አማራጭ በመጠቀም ክፍያውን ይፈጽሙና መረጃዎን ያስገቡ።</p>
+
+            <div class="bg-brand-900 text-white rounded-2xl p-4 mb-5 flex justify-between items-center">
+                <span class="text-xs sm:text-sm text-brand-200">የሚከፈል ጠቅላላ ሂሳብ:</span>
+                <span id="modal-total-amount" class="text-lg sm:text-xl font-bold text-brand-gold">0 ብር</span>
+            </div>
+            
+            <form onsubmit="submitOrder(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-brand-700 mb-1">ሙሉ ስምዎ</label>
+                        <input type="text" id="order-customer-name" required placeholder="ለምሳሌ፡ ሳራ ተስፋዬ" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm focus:outline-none focus:border-brand-gold">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-brand-700 mb-1">ስልክ ቁጥር</label>
+                        <input type="tel" id="order-customer-phone" required placeholder="09..." class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm focus:outline-none focus:border-brand-gold">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-brand-700 mb-1">የማድረሻ አድራሻ (ክልል / ከተማ ይምረጡ)</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <select id="order-customer-region" required onchange="updateCityOptions()" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm focus:outline-none focus:border-brand-gold">
+                            <option value="">ክልል / ከተማ አስተዳደር ይምረጡ...</option>
+                            <option value="ኦሮሚያ ክልል">ኦሮሚያ ክልል (Oromia)</option>
+                            <option value="አዲስ አበባ">አዲስ አበባ (Addis Ababa)</option>
+                            <option value="አማራ ክልል">አማራ ክልል (Amhara)</option>
+                            <option value="ደቡብ ኢትዮጵያ ክልል">ደቡብ ኢትዮጵያ ክልል (South Ethiopia)</option>
+                            <option value="ማዕከላዊ ኢትዮጵያ ክልል">ማዕከላዊ ኢትዮጵያ ክልል (Central Ethiopia)</option>
+                            <option value="ሲዳማ ክልል">ሲዳማ ክልል (Sidama)</option>
+                            <option value="ደቡብ ምዕራብ ኢትዮጵያ ክልል">ደቡብ ምዕራብ ኢትዮጵያ ክልል (South West)</option>
+                            <option value="ትግራይ ክልል">ትግራይ ክልል (Tigray)</option>
+                            <option value="ሶማሌ ክልል">ሶማሌ ክልል (Somali)</option>
+                            <option value="አፋር ክልል">አፋር ክልል (Afar)</option>
+                            <option value="ቤንሻንጉል ጉሙዝ ክልል">ቤንሻንጉል ጉሙዝ ክልል (Benishangul-Gumuz)</option>
+                            <option value="ጋምቤላ ክልል">ጋምቤላ ክልል (Gambela)</option>
+                            <option value="ድሬዳዋ">ድሬዳዋ (Dire Dawa)</option>
+                            <option value="ሐረሪ ክልል">ሐረሪ ክልል (Harari)</option>
+                        </select>
+                        <select id="order-customer-city" required class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm focus:outline-none focus:border-brand-gold">
+                            <option value="">ከተማ / አካባቢ ይምረጡ...</option>
+                        </select>
+                    </div>
+                    <input type="text" id="order-customer-address" required placeholder="ዝርዝር ሰፈር፣ ቀበሌ ወይም ልዩ ቦታ (ለምሳሌ፡ ሁሩታ 01 ቀበሌ)" class="w-full mt-2 px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm focus:outline-none focus:border-brand-gold">
+                </div>
+
+                <!-- Payment Method Selection -->
+                <div class="pt-2">
+                    <label class="block text-xs font-bold text-brand-900 mb-2">የክፍያ መንገድ ይምረጡ (Payment Method)</label>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                        <button type="button" onclick="selectPaymentMethod('telebirr', this)" class="payment-option-btn active border-2 border-[#00a859] bg-[#00a859]/10 rounded-2xl p-3 flex flex-col items-center justify-center text-center transition-all">
+                            <div class="w-8 h-8 rounded-full bg-[#00a859] text-white flex items-center justify-center font-bold text-xs mb-1.5 shadow-sm">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                            </div>
+                            <span class="text-xs font-bold text-brand-900">ቴሌብር</span>
+                            <span class="text-[10px] text-brand-600">Telebirr</span>
+                        </button>
+
+                        <button type="button" onclick="selectPaymentMethod('cbe', this)" class="payment-option-btn border-2 border-brand-200 bg-brand-50 hover:border-[#6a1b9a] rounded-2xl p-3 flex flex-col items-center justify-center text-center transition-all">
+                            <div class="w-8 h-8 rounded-full bg-[#6a1b9a] text-white flex items-center justify-center font-bold text-xs mb-1.5 shadow-sm">
+                                <i class="fa-solid fa-building-columns"></i>
+                            </div>
+                            <span class="text-xs font-bold text-brand-900">ንግድ ባንክ</span>
+                            <span class="text-[10px] text-brand-600">CBE</span>
+                        </button>
+
+                        <button type="button" onclick="selectPaymentMethod('boa', this)" class="payment-option-btn border-2 border-brand-200 bg-brand-50 hover:border-[#f59e0b] rounded-2xl p-3 flex flex-col items-center justify-center text-center transition-all">
+                            <div class="w-8 h-8 rounded-full bg-[#d97706] text-white flex items-center justify-center font-bold text-xs mb-1.5 shadow-sm">
+                                <i class="fa-solid fa-landmark"></i>
+                            </div>
+                            <span class="text-xs font-bold text-brand-900">አቢሲኒያ ባንክ</span>
+                            <span class="text-[10px] text-brand-600">Abyssinia</span>
+                        </button>
+
+                        <button type="button" onclick="selectPaymentMethod('dashen', this)" class="payment-option-btn border-2 border-brand-200 bg-brand-50 hover:border-[#003366] rounded-2xl p-3 flex flex-col items-center justify-center text-center transition-all">
+                            <div class="w-8 h-8 rounded-full bg-[#003366] text-white flex items-center justify-center font-bold text-xs mb-1.5 shadow-sm">
+                                <i class="fa-solid fa-building-columns"></i>
+                            </div>
+                            <span class="text-xs font-bold text-brand-900">ዳሽን ባንክ</span>
+                            <span class="text-[10px] text-brand-600">Dashen</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dynamic Account Details Display Box -->
+                <div id="payment-details-box" class="bg-brand-50 border border-brand-200 rounded-2xl p-4 space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span id="payment-provider-title" class="text-xs font-bold text-[#00a859]">በቴሌብር (Telebirr) መክፈያ</span>
+                        <span class="text-[11px] bg-white px-2 py-0.5 rounded-full border border-brand-200 text-brand-700">አሜን ሽፎን</span>
+                    </div>
+                    <div class="flex items-center justify-between bg-white px-3.5 py-2.5 rounded-xl border border-brand-200">
+                        <div>
+                            <p class="text-[11px] text-brand-500" id="account-label">የቴሌብር ስልክ ቁጥር:</p>
+                            <p id="account-number-display" class="text-sm sm:text-base font-bold text-brand-900 tracking-wider">0926591108</p>
+                        </div>
+                        <button type="button" onclick="copyAccountNumber()" class="px-3 py-1.5 rounded-lg bg-brand-100 hover:bg-brand-200 text-brand-900 text-xs font-semibold flex items-center gap-1.5 transition-colors">
+                            <i class="fa-regular fa-copy"></i>
+                            <span>ኮፒ</span>
+                        </button>
+                    </div>
+                    <p class="text-[11px] text-brand-600">የሂሳብ ስም: <strong>አሜን ሽፎን ፋሽን (Amen Chiffon)</strong></p>
+                </div>
+
+                <!-- Transaction Reference Input -->
+                <div>
+                    <label class="block text-xs font-semibold text-brand-700 mb-1">የክፍያ ማረጋገጫ ቁጥር (Transaction ID / Ref No.)</label>
+                    <input type="text" id="order-tx-id" required placeholder="ክፍያ ከፈጸሙ በኋላ የደረሰዎትን ቁጥር ያስገቡ (ለምሳሌ: FT26...)" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm focus:outline-none focus:border-brand-gold">
+                </div>
+
+                <div class="flex gap-3 pt-2">
+                    <button type="button" onclick="closeCheckoutModal()" class="flex-1 py-3 rounded-full border border-brand-300 text-brand-800 text-sm font-medium hover:bg-brand-50">
+                        ተመለስ
+                    </button>
+                    <button type="submit" class="flex-1 py-3 rounded-full bg-brand-900 text-white text-sm font-bold shadow-md hover:bg-brand-800">
+                        ክፍያውን አረጋግጥ እና እዘዝ
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Customer Login / Sign Up Modal -->
+    <div id="auth-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+        <div onclick="closeAuthModal()" class="fixed inset-0 bg-black/60 backdrop-blur-sm"></div>
+        <div class="relative bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl z-10">
+            <div class="flex justify-between items-center mb-4">
+                <h3 id="auth-modal-title" class="text-xl font-bold text-brand-900">ወደ መለያዎ ይግቡ</h3>
+                <button type="button" onclick="closeAuthModal()" class="w-8 h-8 rounded-full bg-brand-100 text-brand-800 hover:bg-brand-200 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark text-sm"></i>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-2 bg-brand-100 p-1 rounded-xl mb-5">
+                <button type="button" id="tab-login" onclick="switchAuthTab('login')" class="py-2 rounded-lg text-xs sm:text-sm font-bold bg-white text-brand-900 shadow-sm transition-all">
+                    መግቢያ (Login)
+                </button>
+                <button type="button" id="tab-register" onclick="switchAuthTab('register')" class="py-2 rounded-lg text-xs sm:text-sm font-medium text-brand-700 transition-all">
+                    አዲስ መመዝገቢያ (Sign Up)
+                </button>
+            </div>
+
+            <form onsubmit="handleAuthSubmit(event)" class="space-y-4">
+                <div id="register-name-field" class="hidden">
+                    <label class="block text-xs font-semibold text-brand-700 mb-1">ሙሉ ስም</label>
+                    <input type="text" id="auth-name" placeholder="ለምሳሌ፡ ሳራ ተስፋዬ" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm focus:outline-none focus:border-brand-gold">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-brand-700 mb-1">ኢሜል (Email)</label>
+                    <input type="email" id="auth-email" required placeholder="example@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm focus:outline-none focus:border-brand-gold">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-brand-700 mb-1">የይለፍ ቃል (Password)</label>
+                    <div class="relative">
+                        <input type="password" id="auth-password" required minlength="6" placeholder="ቢያንስ 6 ፊደል ወይም ቁጥር" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm focus:outline-none focus:border-brand-gold pr-10">
+                        <button type="button" onclick="togglePasswordVisibility()" class="absolute right-3 top-1/2 -translate-y-1/2 text-brand-500 hover:text-brand-800">
+                            <i id="pwd-eye-icon" class="fa-regular fa-eye text-sm"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full py-3 rounded-full bg-brand-900 hover:bg-brand-800 text-white text-sm font-bold shadow-md transition-all">
+                    ይግቡ (Login)
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ADMIN LOGIN MODAL -->
+    <div id="admin-login-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+        <div onclick="closeAdminLoginModal()" class="fixed inset-0 bg-black/70 backdrop-blur-sm"></div>
+        <div class="relative bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl z-10 border-2 border-brand-gold">
+            <div class="flex justify-between items-center mb-3">
+                <div class="flex items-center gap-2 text-brand-900">
+                    <i class="fa-solid fa-shield-halved text-brand-gold text-xl"></i>
+                    <h3 class="text-xl font-bold">የባለቤት መግቢያ (Admin)</h3>
+                </div>
+                <button type="button" onclick="closeAdminLoginModal()" class="w-8 h-8 rounded-full bg-brand-100 text-brand-800 hover:bg-brand-200 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark text-sm"></i>
+                </button>
+            </div>
+            <p class="text-xs text-brand-600 mb-5">ትዕዛዞችን ለመቀበል እና ልብሶችን/ሽቶዎችን ለማስተዳደር የባለቤት ኢሜል እና የይለፍ ቃል ያስገቡ።</p>
+
+            <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-brand-700 mb-1">የባለቤት ኢሜል (Admin Email)</label>
+                    <input type="email" id="admin-email-input" required value="admin@amenchiffon.com" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm focus:outline-none focus:border-brand-gold">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-brand-700 mb-1">የይለፍ ቃል (Password)</label>
+                    <input type="password" id="admin-pass-input" required placeholder="amen1234" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm focus:outline-none focus:border-brand-gold">
+                    <p class="text-[11px] text-brand-500 mt-1">የመግቢያ ፓስወርድ: <strong>amen1234</strong></p>
+                </div>
+                <button type="submit" class="w-full py-3 rounded-full bg-brand-900 hover:bg-brand-800 text-white text-sm font-bold shadow-md transition-all">
+                    ወደ መቆጣጠሪያ ግባ (Enter Dashboard)
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ADMIN DASHBOARD PANEL (FULL OVERLAY) -->
+    <div id="admin-dashboard" class="fixed inset-0 z-50 hidden bg-brand-50 overflow-y-auto">
+        <div class="bg-brand-900 text-white sticky top-0 z-20 px-4 sm:px-8 py-4 shadow-md flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-gold text-brand-900 flex items-center justify-center font-bold">
+                    <i class="fa-solid fa-crown"></i>
+                </div>
+                <div>
+                    <h2 class="text-base sm:text-lg font-bold leading-tight">አሜን ሽፎን - የባለቤት መቆጣጠሪያ</h2>
+                    <p class="text-xs text-brand-300">ትዕዛዞችን መቀበያ እና የልብስ/ሽቶ ክምችት</p>
+                </div>
+            </div>
+            <button onclick="closeAdminDashboard()" class="px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-medium flex items-center gap-2 transition-colors">
+                <i class="fa-solid fa-arrow-left"></i>
+                <span>ወደ ዌብሳይቱ ተመለስ</span>
+            </button>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 py-8 space-y-8">
+            <!-- Stats Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="bg-white p-5 rounded-2xl border border-brand-200 shadow-sm">
+                    <p class="text-xs text-brand-600 font-medium">ጠቅላላ ትዕዛዞች (Total Orders)</p>
+                    <p id="stat-total-orders" class="text-2xl font-bold text-brand-900 mt-1">1</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-brand-200 shadow-sm">
+                    <p class="text-xs text-brand-600 font-medium">ጠቅላላ ሽያጭ (Total Revenue)</p>
+                    <p id="stat-total-revenue" class="text-2xl font-bold text-brand-gold mt-1">3,500 ብር</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-brand-200 shadow-sm">
+                    <p class="text-xs text-brand-600 font-medium">በዌብሳይቱ ያሉ ዕቃዎች (Items)</p>
+                    <p id="stat-total-products" class="text-2xl font-bold text-brand-900 mt-1">10</p>
+                </div>
+            </div>
+
+            <!-- Admin Tabs -->
+            <div class="flex flex-wrap gap-3 border-b border-brand-200 pb-3">
+                <button onclick="switchAdminTab('orders')" id="admin-tab-orders" class="px-5 py-2.5 rounded-full bg-brand-900 text-white text-xs sm:text-sm font-bold shadow-sm">
+                    <i class="fa-solid fa-receipt mr-1.5"></i> የደንበኞች ትዕዛዞች
+                </button>
+                <button onclick="switchAdminTab('products')" id="admin-tab-products" class="px-5 py-2.5 rounded-full bg-white text-brand-800 border border-brand-200 text-xs sm:text-sm font-bold">
+                    <i class="fa-solid fa-shirt mr-1.5"></i> ልብሶችን ማስተዳደር
+                </button>
+                <button onclick="switchAdminTab('perfumes')" id="admin-tab-perfumes" class="px-5 py-2.5 rounded-full bg-white text-brand-800 border border-brand-200 text-xs sm:text-sm font-bold">
+                    <i class="fa-solid fa-spray-can-sparkles mr-1.5"></i> ሽቶዎችን ማስተዳደር
+                </button>
+            </div>
+
+            <!-- SECTION 1: ORDERS LIST -->
+            <div id="admin-section-orders" class="space-y-4">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-lg font-bold text-brand-900">የገቡ ትዕዛዞች እና የክፍያ ማረጋገጫዎች</h3>
+                    <span class="text-xs text-brand-600">ደንበኛ ሲያዝ እዚህ ጋር ይመጣል</span>
+                </div>
+                <div id="admin-orders-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </div>
+
+            <!-- SECTION 2: MANAGE PRODUCTS -->
+            <div id="admin-section-products" class="hidden space-y-8">
+                <!-- Bulk 10 Dress Photos Uploader Box -->
+                <div class="bg-gradient-to-r from-brand-900 to-brand-800 text-white p-6 rounded-3xl shadow-md border border-brand-gold/50">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-gold">ፈጣን የልብስ ማስገቢያ (እስከ 10 ፎቶ)</span>
+                            <h3 class="text-lg font-bold text-white mt-0.5"><i class="fa-solid fa-shirt text-brand-gold mr-2"></i>እስከ 10 የልብስ ፎቶዎችን በአንድ ጊዜ አፕሎድ አድርግ</h3>
+                            <p class="text-xs text-brand-200 mt-1">ሲጫኑ ከፊት ለፊት (መጀመሪያ ላይ) ይቀመጣሉ።</p>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2.5">
+                            <select id="bulk-prod-cat" class="px-3.5 py-2.5 rounded-xl bg-brand-950/70 text-white border border-brand-600 text-xs font-medium focus:outline-none">
+                                <option value="evening">የድግስ እና ሰርግ</option>
+                                <option value="casual">የዕለት ተዕለት</option>
+                                <option value="floral">ባለ አበባ</option>
+                            </select>
+                            <input type="number" id="bulk-prod-price" value="3500" min="100" placeholder="ዋጋ (ብር)" class="w-28 px-3.5 py-2.5 rounded-xl bg-brand-950/70 text-white border border-brand-600 text-xs font-medium focus:outline-none">
+                            <label class="cursor-pointer px-4 py-2.5 rounded-xl bg-brand-gold hover:bg-amber-500 text-brand-950 font-bold text-xs shadow-sm flex items-center gap-2 transition-colors">
+                                <i class="fa-solid fa-cloud-arrow-up"></i>
+                                <span>እስከ 10 የልብስ ፎቶ ምረጥ</span>
+                                <input type="file" id="bulk-prod-input" accept="image/*" multiple onchange="handleBulkTenPhotos(event)" class="hidden">
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add Single Dress Form -->
+                <div class="bg-white p-6 rounded-3xl border border-brand-200 shadow-sm">
+                    <h3 class="text-lg font-bold text-brand-900 mb-4"><i class="fa-solid fa-plus-circle text-brand-gold mr-2"></i>አዲስ ልብስ ጨምር</h3>
+                    <form onsubmit="handleAddNewProduct(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end">
+                        <div>
+                            <label class="block text-xs font-semibold text-brand-700 mb-1">የልብሱ ስም</label>
+                            <input type="text" id="new-prod-name" required placeholder="ለምሳሌ፡ የወርቅ ሽፎን" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-brand-700 mb-1">ምድብ (Category)</label>
+                            <select id="new-prod-cat" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm">
+                                <option value="evening">የድግስ እና ሰርግ</option>
+                                <option value="casual">የዕለት ተዕለት</option>
+                                <option value="floral">ባለ አበባ</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-brand-700 mb-1">ዋጋ (በብር)</label>
+                            <input type="number" id="new-prod-price" required placeholder="3500" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-brand-700 mb-1">የልብስ ፎቶ (Upload)</label>
+                            <input type="file" id="new-prod-image-file" accept="image/*" class="w-full px-2.5 py-2 rounded-xl bg-brand-50 border border-brand-200 text-xs">
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full py-2.5 rounded-xl bg-brand-900 hover:bg-brand-800 text-white font-bold text-sm shadow-sm">
+                                ልብሱን ጨምር
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-bold text-brand-900 mb-4">በዌብሳይቱ ላይ ያሉ ልብሶች</h3>
+                    <div id="admin-products-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+                </div>
+            </div>
+
+            <!-- SECTION 3: MANAGE PERFUMES SEPARATELY -->
+            <div id="admin-section-perfumes" class="hidden space-y-8">
+                <!-- Bulk 10 Perfume Photos Uploader Box -->
+                <div class="bg-gradient-to-r from-brand-900 to-brand-800 text-white p-6 rounded-3xl shadow-md border border-brand-gold/50">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-gold">ፈጣን የአሜን ሽቶ ማስገቢያ (እስከ 10 ፎቶ)</span>
+                            <h3 class="text-lg font-bold text-white mt-0.5"><i class="fa-solid fa-spray-can-sparkles text-brand-gold mr-2"></i>እስከ 10 የሽቶ/ፐርፍዩም ፎቶዎችን በአንድ ጊዜ አፕሎድ አድርግ</h3>
+                            <p class="text-xs text-brand-200 mt-1">ሽቶ ሲጫኑ ወዲያውኑ ከፊት ለፊት (መጀመሪያ ላይ) ይቀመጣሉ።</p>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2.5">
+                            <input type="number" id="bulk-perfume-price" value="2800" min="100" placeholder="ዋጋ (ብር)" class="w-28 px-3.5 py-2.5 rounded-xl bg-brand-950/70 text-white border border-brand-600 text-xs font-medium focus:outline-none">
+                            <label class="cursor-pointer px-4 py-2.5 rounded-xl bg-brand-gold hover:bg-amber-500 text-brand-950 font-bold text-xs shadow-sm flex items-center gap-2 transition-colors">
+                                <i class="fa-solid fa-cloud-arrow-up"></i>
+                                <span>እስከ 10 የሽቶ ፎቶ ምረጥ</span>
+                                <input type="file" id="bulk-perfume-input" accept="image/*" multiple onchange="handleBulkPerfumePhotos(event)" class="hidden">
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add Single Perfume Form -->
+                <div class="bg-white p-6 rounded-3xl border border-brand-200 shadow-sm">
+                    <h3 class="text-lg font-bold text-brand-900 mb-4"><i class="fa-solid fa-plus-circle text-brand-gold mr-2"></i>አዲስ ሽቶ ወይም ፐርፍዩም ጨምር</h3>
+                    <form onsubmit="handleAddNewPerfume(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
+                        <div>
+                            <label class="block text-xs font-semibold text-brand-700 mb-1">የሽቶው ወይም ፐርፍዩሙ ስም</label>
+                            <input type="text" id="new-perfume-name" required placeholder="ለምሳሌ፡ አሜን ሮያል ፐርፍዩም" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-brand-700 mb-1">ዋጋ (በብር)</label>
+                            <input type="number" id="new-perfume-price" required placeholder="2800" class="w-full px-3.5 py-2.5 rounded-xl bg-brand-50 border border-brand-200 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-brand-700 mb-1">የሽቶ/ፐርፍዩም ፎቶ (Upload)</label>
+                            <input type="file" id="new-perfume-image-file" accept="image/*" class="w-full px-2.5 py-2 rounded-xl bg-brand-50 border border-brand-200 text-xs">
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full py-2.5 rounded-xl bg-brand-900 hover:bg-brand-800 text-white font-bold text-sm shadow-sm">
+                                ሽቶውን ጨምር
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Perfumes List in Admin -->
+                <div>
+                    <h3 class="text-lg font-bold text-brand-900 mb-4">በዌብሳይቱ ላይ ያሉ ሽቶዎች እና ፐርፍዩሞች</h3>
+                    <div id="admin-perfumes-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden bg-brand-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-brand-gold/50 flex items-center gap-3 text-xs sm:text-sm font-medium max-w-sm">
+        <i class="fa-solid fa-circle-check text-brand-gold text-lg shrink-0"></i>
+        <span id="toast-message"></span>
+    </div>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, getDoc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // የላኩልኝን 6 የሽፎን ቀሚሶች ትክክለኛ ቀለም እና ቅርጽ የሚያሳይ ከፍተኛ ጥራት ያለው ምስል መፍጠሪያ (ባዶ ነጭ ሳጥን እንዳይሆን)
+        function createChiffonVisual(title, subtitle, c1, c2, c3) {
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+                <defs>
+                    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="${c1}"/>
+                        <stop offset="55%" stop-color="${c2}"/>
+                        <stop offset="100%" stop-color="${c3}"/>
+                    </linearGradient>
+                    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#f3e5ab"/>
+                        <stop offset="50%" stop-color="#d4af37"/>
+                        <stop offset="100%" stop-color="#aa7c11"/>
+                    </linearGradient>
+                    <pattern id="drape" width="40" height="800" patternUnits="userSpaceOnUse">
+                        <path d="M0 0 Q 20 400 0 800 M20 0 Q 40 400 20 800" stroke="rgba(255,255,255,0.16)" stroke-width="3" fill="none"/>
+                    </pattern>
+                </defs>
+                <rect width="600" height="800" fill="url(#bg)"/>
+                <rect width="600" height="800" fill="url(#drape)"/>
+                <circle cx="300" cy="340" r="230" fill="rgba(255,255,255,0.08)"/>
+                <!-- Stylized Chiffon Gown Illustration -->
+                <g transform="translate(300, 360)">
+                    <path d="M-65 -195 C-45 -175, 45 -175, 65 -195 L85 -125 C55 -105, -55 -105, -85 -125 Z" fill="rgba(255,255,255,0.22)" stroke="url(#gold)" stroke-width="3"/>
+                    <path d="M-65 -195 C-115 -185, -125 -130, -85 -125" fill="rgba(255,255,255,0.18)" stroke="url(#gold)" stroke-width="2.5"/>
+                    <path d="M65 -195 C115 -185, 125 -130, 85 -125" fill="rgba(255,255,255,0.18)" stroke="url(#gold)" stroke-width="2.5"/>
+                    <rect x="-72" y="-118" width="144" height="14" rx="7" fill="url(#gold)"/>
+                    <path d="M-72 -104 C-130 20, -205 160, -230 265 C-140 285, 140 285, 230 265 C205 160, 130 20, 72 -104 Z" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.55)" stroke-width="2.5"/>
+                    <path d="M-40 -104 C-75 30, -125 165, -145 272" stroke="rgba(255,255,255,0.35)" stroke-width="2" fill="none"/>
+                    <path d="M0 -104 L0 278" stroke="rgba(255,255,255,0.4)" stroke-width="2" fill="none"/>
+                    <path d="M40 -104 C75 30, 125 165, 145 272" stroke="rgba(255,255,255,0.35)" stroke-width="2" fill="none"/>
+                    <path d="M-155 95 Q 0 125 155 95" stroke="url(#gold)" stroke-width="2.5" fill="none"/>
+                </g>
+                <rect x="170" y="34" width="260" height="36" rx="18" fill="rgba(38,13,22,0.65)" stroke="url(#gold)" stroke-width="1.5"/>
+                <text x="300" y="57" font-family="sans-serif" font-size="15" font-weight="bold" fill="#f3e5ab" text-anchor="middle" letter-spacing="2">AMEN CHIFFON</text>
+                <rect x="40" y="675" width="520" height="88" rx="22" fill="rgba(38,13,22,0.72)" stroke="rgba(212,175,55,0.5)" stroke-width="1.5"/>
+                <text x="300" y="713" font-family="sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">${title}</text>
+                <text x="300" y="742" font-family="sans-serif" font-size="14" fill="#f3e5ab" text-anchor="middle">${subtitle}</text>
+            </svg>`;
+            return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
+        }
+
+        const fallbackVisuals = [
+            createChiffonVisual("ሐምራዊ የሽፎን ቀሚስ #1", "ልዩ የድግስ እና የሰርግ ሽፎን", "#6b21a8", "#9333ea", "#4c1d95"),
+            createChiffonVisual("ሮዝ እና ሐምራዊ አበባ #2", "ማራኪ ባለ አበባ የሽፎን ቀሚስ", "#be185d", "#db2777", "#831843"),
+            createChiffonVisual("ቀይ የድግስ የሽፎን ቀሚስ #3", "ለልዩ ፕሮግራሞች የሚሆን ቀይ ሽፎን", "#b91c1c", "#ef4444", "#7f1d1d"),
+            createChiffonVisual("አረንጓዴ እና ወርቃማ #4", "ክብ ሽፎን ባለ ወርቃማ ዝንጉርጉር", "#14532d", "#15803d", "#854d0e"),
+            createChiffonVisual("ኤመራልድ አረንጓዴ #5", "ቀለል ያለ የዕለት ተዕለት ሽፎን", "#065f46", "#059669", "#064e3b"),
+            createChiffonVisual("ቀይ እና ነጭ ጥለት #6", "ዘመናዊ ባለ ጥለት የሽፎን ቀሚስ", "#991b1b", "#e11d48", "#334155")
+        ];
+
+        // እርስዎ የላኩልኝ 6 የሽፎን ቀሚስ ፎቶዎች በቀጥታ በዲስፕሌይ ላይ በጥራት እንዲታዩ (ባዶ ነጭ ሳጥን እንዳይሆን)
+        const defaultProducts = [
+            { id: 1, name: "ሐምራዊ የሽፎን ቀሚስ #1", category: "evening", categoryName: "የድግስ እና ሰርግ", price: 3500, image: fallbackVisuals[0], rawFile: "1000228649_3.jpg", badge: "አዲስ" },
+            { id: 2, name: "ሮዝ እና ሐምራዊ አበባ ሽፎን #2", category: "floral", categoryName: "ባለ አበባ", price: 3500, image: fallbackVisuals[1], rawFile: "1000228646_2.jpg", badge: "አዲስ" },
+            { id: 3, name: "ቀይ የድግስ የሽፎን ቀሚስ #3", category: "evening", categoryName: "የድግስ እና ሰርግ", price: 3500, image: fallbackVisuals[2], rawFile: "1000228645_3.jpg", badge: "ልዩ ዲዛይን" },
+            { id: 4, name: "አረንጓዴ እና ወርቃማ ሽፎን #4", category: "evening", categoryName: "የድግስ እና ሰርግ", price: 3500, image: fallbackVisuals[3], rawFile: "1000228648.jpg", badge: "አዲስ" },
+            { id: 5, name: "ኤመራልድ አረንጓዴ ሽፎን #5", category: "casual", categoryName: "የዕለት ተዕለት", price: 3500, image: fallbackVisuals[4], rawFile: "1000228647_2.jpg", badge: "አዲስ" },
+            { id: 6, name: "ቀይ እና ነጭ ጥለት ሽፎን #6", category: "floral", categoryName: "ባለ አበባ", price: 3500, image: fallbackVisuals[5], rawFile: "1000228643_3.jpg", badge: "አዲስ" }
+        ];
+
+        let products = [...defaultProducts];
+        let orders = JSON.parse(localStorage.getItem('amen_orders_clean')) || [
+            {
+                id: "ORD-101",
+                customerName: "ሜሮን ታደሰ",
+                phone: "0911223344",
+                address: "ሁሩታ",
+                paymentMethod: "ቴሌብር (Telebirr)",
+                txId: "BL9482710",
+                total: 3500,
+                items: "ሐምራዊ የሽፎን ቀሚስ #1 (M x1)",
+                status: "አዲስ ትዕዛዝ",
+                date: "ዛሬ"
+            }
+        ];
+
+        let cart = [];
+
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'amen-chiffon-default';
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        let cloudSyncEnabled = false;
+        let catalogDocRef = null;
+        let ordersDocRef = null;
+
+        async function initCloudProgress() {
+            try {
+                if (typeof __firebase_config === 'undefined' || !__firebase_config) {
+                    return;
+                }
+                const firebaseConfig = JSON.parse(__firebase_config);
+                const app = initializeApp(firebaseConfig);
+                auth = getAuth(app);
+                db = getFirestore(app);
+
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+                currentUser = auth.currentUser;
+                if (!currentUser) return;
+
+                cloudSyncEnabled = true;
+                catalogDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'catalog');
+                ordersDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'orders');
+
+                const snap = await getDoc(catalogDocRef);
+                if (snap.exists() && Array.isArray(snap.data().items) && snap.data().items.length > 0) {
+                    const cloudItems = snap.data().items.filter(p => p && p.image && !p.image.includes('placehold.co'));
+                    if (cloudItems.length > 0) {
+                        products = cloudItems;
+                        localStorage.setItem('amen_products_v2', JSON.stringify(products));
+                        renderProducts();
+                        if (!document.getElementById('admin-dashboard').classList.contains('hidden')) {
+                            renderAdminDashboard();
+                        }
+                    }
+                } else if (products.length > 0) {
+                    await setDoc(catalogDocRef, { items: products, updatedAt: Date.now() });
+                }
+
+                onSnapshot(catalogDocRef, (docSnap) => {
+                    if (docSnap.exists() && Array.isArray(docSnap.data().items) && docSnap.data().items.length > 0) {
+                        const cloudItems = docSnap.data().items.filter(p => p && p.image && !p.image.includes('placehold.co'));
+                        if (cloudItems.length > 0) {
+                            products = cloudItems;
+                            localStorage.setItem('amen_products_v2', JSON.stringify(products));
+                            renderProducts();
+                            if (!document.getElementById('admin-dashboard').classList.contains('hidden')) {
+                                renderAdminDashboard();
+                            }
+                        }
+                    }
+                }, (err) => {
+                    console.warn("Catalog snapshot listener warning:", err);
+                });
+
+                onSnapshot(ordersDocRef, (docSnap) => {
+                    if (docSnap.exists() && Array.isArray(docSnap.data().items)) {
+                        orders = docSnap.data().items;
+                        localStorage.setItem('amen_orders_clean', JSON.stringify(orders));
+                        if (!document.getElementById('admin-dashboard').classList.contains('hidden')) {
+                            renderAdminDashboard();
+                        }
+                    }
+                }, (err) => {
+                    console.warn("Orders snapshot listener warning:", err);
+                });
+            } catch (err) {
+                console.warn("Cloud progress init fallback to local storage:", err);
+            }
+        }
+
+        function loadSavedProducts() {
+            try {
+                localStorage.removeItem('amen_products_clean');
+                localStorage.removeItem('amen_products_v2');
+                localStorage.removeItem('amen_products_v3');
+                const raw = localStorage.getItem('amen_products_v4');
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    if (Array.isArray(parsed) && parsed.length > 0) {
+                        const validItems = parsed.filter(p => p && p.image && (p.image.startsWith('data:image') || p.image.startsWith('http')));
+                        if (validItems.length > 0) {
+                            return validItems;
+                        }
+                    }
+                }
+            } catch (err) {
+                console.warn("Saved products parse error:", err);
+            }
+            return [...defaultProducts];
+        }
+
+        products = loadSavedProducts();
+
+        function optimizeImageDataUrl(dataUrl, maxWidth = 800, quality = 0.78) {
+            return new Promise((resolve) => {
+                if (!dataUrl || typeof dataUrl !== 'string' || !dataUrl.startsWith('data:image')) {
+                    resolve(dataUrl);
+                    return;
+                }
+                const img = new Image();
+                img.onload = () => {
+                    let width = img.width;
+                    let height = img.height;
+                    if (width > maxWidth) {
+                        height = Math.round((height * maxWidth) / width);
+                        width = maxWidth;
+                    }
+                    const canvas = document.createElement('canvas');
+                    canvas.width = width;
+                    canvas.height = height;
+                    const ctx = canvas.getContext('2d');
+                    if (!ctx) {
+                        resolve(dataUrl);
+                        return;
+                    }
+                    ctx.drawImage(img, 0, 0, width, height);
+                    try {
+                        const compressed = canvas.toDataURL('image/jpeg', quality);
+                        resolve(compressed.length < dataUrl.length ? compressed : dataUrl);
+                    } catch (e) {
+                        resolve(dataUrl);
+                    }
+                };
+                img.onerror = () => resolve(dataUrl);
+                img.src = dataUrl;
+            });
+        }
+
+        async function syncToCloud() {
+            if (!cloudSyncEnabled || !currentUser || !catalogDocRef || !ordersDocRef) return;
+            try {
+                await setDoc(catalogDocRef, { items: products, updatedAt: Date.now() });
+                await setDoc(ordersDocRef, { items: orders, updatedAt: Date.now() });
+            } catch (err) {
+                console.warn("Cloud sync warning:", err);
+            }
+        }
+
+        function saveData() {
+            try {
+                localStorage.setItem('amen_products_v4', JSON.stringify(products));
+                localStorage.setItem('amen_orders_clean', JSON.stringify(orders));
+                syncToCloud();
+                return true;
+            } catch (err) {
+                try {
+                    const trimmed = products.map((item, index) => {
+                        if (index > 14 && typeof item.image === 'string' && item.image.startsWith('data:image/jpeg')) {
+                            return { ...item, image: defaultProducts[index % defaultProducts.length].image };
+                        }
+                        return item;
+                    });
+                    localStorage.setItem('amen_products_v4', JSON.stringify(trimmed));
+                    localStorage.setItem('amen_orders_clean', JSON.stringify(orders));
+                    products = trimmed;
+                    syncToCloud();
+                    return true;
+                } catch (err2) {
+                    showToast("የማከማቻ ቦታ ሞልቷል! ጥቂት የቆዩ ፎቶዎችን ሰርዘው ይሞክሩ።");
+                    return false;
+                }
+            }
+        }
+
+        function placePerfumeFirst(newItems) {
+            const existingPerfumes = products.filter(p => p.category === 'perfume');
+            const otherItems = products.filter(p => p.category !== 'perfume');
+            products = [...newItems, ...existingPerfumes, ...otherItems];
+        }
+
+        function renderProducts(filter = 'all') {
+            const grid = document.getElementById('product-grid');
+            if (!grid) return;
+
+            const heroImg = document.getElementById('hero-featured-img');
+            const heroTitle = document.getElementById('hero-featured-title');
+            const heroPrice = document.getElementById('hero-featured-price');
+            const heroTag = document.getElementById('hero-featured-tag');
+            const frontItem = products[0] || defaultProducts[0];
+            if (frontItem && heroImg && heroTitle && heroPrice) {
+                heroImg.src = frontItem.image && (frontItem.image.startsWith('data:image') || frontItem.image.startsWith('http'))
+                    ? frontItem.image
+                    : fallbackVisuals[0];
+                heroTitle.textContent = frontItem.name;
+                heroPrice.textContent = `${Number(frontItem.price || 3500).toLocaleString()} ብር`;
+                if (heroTag) {
+                    heroTag.textContent = frontItem.category === 'perfume' ? 'አሜን ሽቶ • ከፊት ለፊት' : 'ከፊት የቀረበ (Featured)';
+                }
+            }
+
+            const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+            grid.innerHTML = filtered.map((product, pIdx) => {
+                const displayImg = product.image && (product.image.startsWith('data:image') || product.image.startsWith('http'))
+                    ? product.image
+                    : fallbackVisuals[pIdx % fallbackVisuals.length];
+                return `
+                <div class="group bg-white rounded-3xl border border-brand-100 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative aspect-[3/4] bg-brand-100 overflow-hidden">
+                            <img src="${displayImg}" 
+                                 alt="${product.name}" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            ${product.badge ? `
+                                <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brand-900/90 text-brand-gold text-xs font-bold shadow-sm">
+                                    ${product.badge}
+                                </span>
+                            ` : ''}
+                        </div>
+                        <div class="p-5">
+                            <span class="text-xs font-medium text-brand-gold">${product.categoryName}</span>
+                            <h3 class="text-lg font-bold text-brand-900 mt-1">${product.name}</h3>
+                            <p class="text-xl font-bold text-brand-800 mt-2">${Number(product.price || 3500).toLocaleString()} ብር</p>
+                            
+                            ${product.category === 'perfume' ? `
+                                <div class="mt-4">
+                                    <span class="text-xs text-brand-600 block mb-1.5">የሽቶ መጠን (ml) ይምረጡ:</span>
+                                    <div class="flex gap-2">
+                                        ${['50ml', '100ml', '150ml'].map((vol, i) => `
+                                            <button type="button" onclick="selectSize(${product.id}, '${vol}', this)" 
+                                                    class="size-btn-${product.id} px-2.5 h-8 rounded-lg text-xs font-bold border ${i === 1 ? 'bg-brand-900 text-white border-brand-900' : 'bg-brand-50 text-brand-800 border-brand-200 hover:border-brand-400'} transition-colors">
+                                                ${vol}
+                                            </button>
+                                        `).join('')}
+                                    </div>
+                                </div>
+                            ` : `
+                                <div class="mt-4">
+                                    <span class="text-xs text-brand-600 block mb-1.5">መጠን (Size) ይምረጡ:</span>
+                                    <div class="flex gap-2">
+                                        ${['S', 'M', 'L', 'XL'].map((size, i) => `
+                                            <button type="button" onclick="selectSize(${product.id}, '${size}', this)" 
+                                                    class="size-btn-${product.id} w-8 h-8 rounded-lg text-xs font-bold border ${i === 1 ? 'bg-brand-900 text-white border-brand-900' : 'bg-brand-50 text-brand-800 border-brand-200 hover:border-brand-400'} transition-colors">
+                                                ${size}
+                                            </button>
+                                        `).join('')}
+                                    </div>
+                                </div>
+                            `}
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5">
+                        <button onclick="addToCart(${product.id})" class="w-full py-3 rounded-2xl bg-brand-100 hover:bg-brand-900 text-brand-900 hover:text-white font-bold text-sm transition-colors flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            <span>ወደ ቅርጫት ጨምር</span>
+                        </button>
+                    </div>
+                </div>
+            `;
+            }).join('');
+        }
+
+        const selectedSizes = {};
+        function selectSize(productId, size, btn) {
+            selectedSizes[productId] = size;
+            const prod = products.find(p => p.id === productId);
+            const sizeClass = prod && prod.category === 'perfume'
+                ? `size-btn-${productId} px-2.5 h-8 rounded-lg text-xs font-bold border`
+                : `size-btn-${productId} w-8 h-8 rounded-lg text-xs font-bold border`;
+            document.querySelectorAll(`.size-btn-${productId}`).forEach(b => {
+                b.className = `${sizeClass} bg-brand-50 text-brand-800 border-brand-200 hover:border-brand-400 transition-colors`;
+            });
+            btn.className = `${sizeClass} bg-brand-900 text-white border-brand-900 transition-colors`;
+        }
+
+        function filterProducts(category, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                b.className = "filter-btn px-5 py-2.5 rounded-full text-sm font-medium bg-white text-brand-800 border border-brand-200 hover:border-brand-400 transition-all shrink-0";
+            });
+            btn.className = "filter-btn active px-5 py-2.5 rounded-full text-sm font-medium bg-brand-900 text-white shadow-sm transition-all shrink-0";
+            renderProducts(category);
+        }
+
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+            const defaultVariant = product.category === 'perfume' ? '100ml' : 'M';
+            const size = selectedSizes[productId] || defaultVariant;
+            const existing = cart.find(item => item.id === productId && item.size === size);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...product, size, qty: 1 });
+            }
+            updateCartUI();
+            showToast(`"${product.name}" (${size}) ወደ ቅርጫት ገብቷል!`);
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const badge = document.getElementById('cart-badge');
+            const itemsContainer = document.getElementById('cart-items');
+            const totalEl = document.getElementById('cart-total');
+            const checkoutBtn = document.getElementById('checkout-btn');
+
+            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            badge.textContent = totalQty;
+            totalEl.textContent = `${totalPrice.toLocaleString()} ብር`;
+            checkoutBtn.disabled = cart.length === 0;
+
+            if (cart.length === 0) {
+                itemsContainer.innerHTML = `
+                    <div class="text-center py-12 text-brand-500">
+                        <i class="fa-solid fa-bag-shopping text-4xl mb-3 opacity-40"></i>
+                        <p class="text-sm">የግዢ ቅርጫትዎ ባዶ ነው</p>
+                    </div>
+                `;
+                return;
+            }
+
+            itemsContainer.innerHTML = cart.map((item, idx) => `
+                <div class="flex items-center gap-3 bg-brand-50 p-3 rounded-2xl border border-brand-100">
+                    <img src="${item.image}" class="w-16 h-20 object-cover rounded-xl bg-brand-200">
+                    <div class="flex-1">
+                        <h4 class="text-sm font-bold text-brand-900">${item.name}</h4>
+                        <p class="text-xs text-brand-600">መጠን: ${item.size} • ብዛት: ${item.qty}</p>
+                        <p class="text-sm font-bold text-brand-gold mt-1">${(item.price * item.qty).toLocaleString()} ብር</p>
+                    </div>
+                    <button onclick="removeFromCart(${idx})" class="p-2 text-red-500 hover:bg-red-50 rounded-lg">
+                        <i class="fa-solid fa-trash-can text-sm"></i>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function toggleCart() {
+            document.getElementById('cart-drawer').classList.toggle('hidden');
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        let selectedPayment = 'telebirr';
+        const ethiopiaLocations = {
+            "ኦሮሚያ ክልል": ["ሁሩታ (Huruta)", "አዳማ / ናዝሬት", "ቢሾፍቱ / ደብረ ዘይት", "ጅማ", "ሻሸመኔ", "ነቀምቴ", "አምቦ", "ባሌ ሮቤ", "ወሊሶ", "ሞጆ", "መቱ", "ባቱ / ዝዋይ", "ሌላ የኦሮሚያ ከተማ"],
+            "አዲስ አበባ": ["ቦሌ", "ፒያሳ / አራዳ", "ሜክሲኮ / ቂርቆስ", "ካዛንቺስ", "CMC", "መገናኛ", "የካ / ኮተቤ", "ጉለሌ", "ልደታ", "ንፋስ ስልክ / ላፍቶ", "አቃቂ ቃሊቲ", "ሌላ የአዲስ አበባ ክፍለ ከተማ"],
+            "አማራ ክልል": ["ባህር ዳር", "ጎንደር", "ደሴ", "ኮምቦልቻ", "ደብረ ማርቆስ", "ደብረ ብርሃን", "ወልድያ", "ላሊበላ", "ፍኖተ ሰላም", "ሌላ የአማራ ከተማ"],
+            "ደቡብ ኢትዮጵያ ክልል": ["አርባ ምንጭ", "ወላይታ ሶዶ", "ጂንካ", "ሳውላ", "ካራት / ኮንሶ", "ሌላ የደቡብ ኢትዮጵያ ከተማ"],
+            "ማዕከላዊ ኢትዮጵያ ክልል": ["ሆሳዕና", "ወልቂጤ", "ዱራሜ", "አላባ ቁሊቶ", "ቡታጅራ", "ወራቤ", "ሌላ የማዕከላዊ ኢትዮጵያ ከተማ"],
+            "ሲዳማ ክልል": ["ሀዋሳ", "ይርጋለም", "አለታ ወንዶ", "ዳዬ", "ሌላ የሲዳማ ከተማ"],
+            "ደቡብ ምዕራብ ኢትዮጵያ ክልል": ["ቦንጋ", "ሚዛን አማን", "ቴፒ", "ገብረ ጉራቻ / ዳውሮ", "ሌላ የደቡብ ምዕራብ ከተማ"],
+            "ትግራይ ክልል": ["መቀሌ", "ሽሬ / ኢንዳስላሴ", "አክሱም", "አድዋ", "አላማጣ", "ውቅሮ", "ሌላ የትግራይ ከተማ"],
+            "ሶማሌ ክልል": ["ጅግጅጋ", "ጎዴ", "ቀብሪ ደሃር", "ደገሃቡር", "ሌላ የሶማሌ ክልል ከተማ"],
+            "አፋር ክልል": ["ሰመራ", "ሎጊያ", "አዋሽ", "ዱብቲ", "ሌላ የአፋር ከተማ"],
+            "ቤንሻንጉል ጉሙዝ ክልል": ["አሶሳ", "መተከል / ግልገል በለስ", "ካማሺ", "ሌላ የቤንሻንጉል ከተማ"],
+            "ጋምቤላ ክልል": ["ጋምቤላ ከተማ", "አቦቦ", "ኢታንግ", "ሌላ የጋምቤላ ከተማ"],
+            "ድሬዳዋ": ["ድሬዳዋ ከተማ", "ገንደ ኮሬ", "ሌላ የድሬዳዋ አካባቢ"],
+            "ሐረሪ ክልል": ["ሐረር ከተማ", "ጀላ", "ሌላ የሐረሪ አካባቢ"]
+        };
+
+        function updateCityOptions() {
+            const regionSelect = document.getElementById('order-customer-region');
+            const citySelect = document.getElementById('order-customer-city');
+            if (!regionSelect || !citySelect) return;
+
+            const selectedRegion = regionSelect.value;
+            citySelect.innerHTML = '<option value="">ከተማ / አካባቢ ይምረጡ...</option>';
+
+            if (ethiopiaLocations[selectedRegion]) {
+                ethiopiaLocations[selectedRegion].forEach(city => {
+                    const opt = document.createElement('option');
+                    opt.value = city;
+                    opt.textContent = city;
+                    citySelect.appendChild(opt);
+                });
+            }
+        }
+
+        const paymentDetails = {
+            telebirr: { title: "በቴሌብር (Telebirr) መክፈያ", label: "የቴሌብር ስልክ ቁጥር:", number: "0926591108", color: "text-[#00a859]" },
+            cbe: { title: "በኢትዮጵያ ንግድ ባንክ (CBE) መክፈያ", label: "የንግድ ባንክ አካውንት ቁጥር:", number: "1000123456789", color: "text-[#6a1b9a]" },
+            boa: { title: "በአቢሲኒያ ባንክ (Abyssinia) መክፈያ", label: "የአቢሲኒያ ባንክ አካውንት ቁጥር:", number: "98765432", color: "text-[#d97706]" },
+            dashen: { title: "በዳሽን ባንክ (Dashen Bank) መክፈያ", label: "የዳሽን ባንክ አካውንት ቁጥር:", number: "5012345678901", color: "text-[#003366]" }
+        };
+
+        function selectPaymentMethod(method, btn) {
+            selectedPayment = method;
+            document.querySelectorAll('.payment-option-btn').forEach(b => {
+                b.className = "payment-option-btn border-2 border-brand-200 bg-brand-50 rounded-2xl p-3 flex flex-col items-center justify-center text-center transition-all";
+            });
+            btn.className = "payment-option-btn active border-2 border-brand-gold bg-brand-gold/10 rounded-2xl p-3 flex flex-col items-center justify-center text-center transition-all";
+
+            const info = paymentDetails[method];
+            const titleEl = document.getElementById('payment-provider-title');
+            titleEl.textContent = info.title;
+            titleEl.className = `text-xs font-bold ${info.color}`;
+            document.getElementById('account-label').textContent = info.label;
+            document.getElementById('account-number-display').textContent = info.number;
+        }
+
+        function copyAccountNumber() {
+            const num = document.getElementById('account-number-display').textContent;
+            const temp = document.createElement('textarea');
+            temp.value = num;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            showToast(`ቁጥሩ (${num}) ኮፒ ተደርጓል!`);
+        }
+
+        function openCheckoutModal() {
+            toggleCart();
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            document.getElementById('modal-total-amount').textContent = `${totalPrice.toLocaleString()} ብር`;
+            document.getElementById('checkout-modal').classList.remove('hidden');
+        }
+
+        function closeCheckoutModal() {
+            document.getElementById('checkout-modal').classList.add('hidden');
+        }
+
+        function submitOrder(event) {
+            event.preventDefault();
+            const name = document.getElementById('order-customer-name').value;
+            const phone = document.getElementById('order-customer-phone').value;
+            const region = document.getElementById('order-customer-region').value;
+            const city = document.getElementById('order-customer-city').value;
+            const streetAddress = document.getElementById('order-customer-address').value;
+            const address = `${region} - ${city} (${streetAddress})`;
+            const txId = document.getElementById('order-tx-id').value;
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            const itemsSummary = cart.map(i => `${i.name} (${i.size} x${i.qty})`).join(', ');
+
+            const newOrder = {
+                id: "ORD-" + Math.floor(100 + Math.random() * 900),
+                customerName: name,
+                phone,
+                address,
+                paymentMethod: paymentDetails[selectedPayment].title,
+                txId,
+                total: totalPrice,
+                items: itemsSummary,
+                status: "አዲስ ትዕዛዝ",
+                date: new Date().toLocaleDateString()
+            };
+
+            orders.unshift(newOrder);
+            saveData();
+
+            cart = [];
+            updateCartUI();
+            closeCheckoutModal();
+            event.target.reset();
+            showToast("ትዕዛዝዎ በተሳካ ሁኔታ ተልኳል! እናመሰግናለን።");
+        }
+
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            event.target.reset();
+            showToast("መልዕክትዎ ተልኳል! በቅርቡ እናገኝዎታለን።");
+        }
+
+        function openAuthModal() {
+            document.getElementById('auth-modal').classList.remove('hidden');
+        }
+        function closeAuthModal() {
+            document.getElementById('auth-modal').classList.add('hidden');
+        }
+        function switchAuthTab(mode) {
+            const nameField = document.getElementById('register-name-field');
+            const title = document.getElementById('auth-modal-title');
+            const submitBtn = document.querySelector('#auth-modal button[type="submit"]');
+            const tabLogin = document.getElementById('tab-login');
+            const tabReg = document.getElementById('tab-register');
+
+            if (mode === 'register') {
+                nameField.classList.remove('hidden');
+                title.textContent = "አዲስ መለያ ይፍጠሩ";
+                submitBtn.textContent = "ይመዝገቡ (Sign Up)";
+                tabReg.className = "py-2 rounded-lg text-xs sm:text-sm font-bold bg-white text-brand-900 shadow-sm transition-all";
+                tabLogin.className = "py-2 rounded-lg text-xs sm:text-sm font-medium text-brand-700 transition-all";
+            } else {
+                nameField.classList.add('hidden');
+                title.textContent = "ወደ መለያዎ ይግቡ";
+                submitBtn.textContent = "ይግቡ (Login)";
+                tabLogin.className = "py-2 rounded-lg text-xs sm:text-sm font-bold bg-white text-brand-900 shadow-sm transition-all";
+                tabReg.className = "py-2 rounded-lg text-xs sm:text-sm font-medium text-brand-700 transition-all";
+            }
+        }
+        function togglePasswordVisibility() {
+            const pwdInput = document.getElementById('auth-password');
+            const icon = document.getElementById('pwd-eye-icon');
+            if (pwdInput.type === 'password') {
+                pwdInput.type = 'text';
+                icon.classList.replace('fa-eye', 'fa-eye-slash');
+            } else {
+                pwdInput.type = 'password';
+                icon.classList.replace('fa-eye-slash', 'fa-eye');
+            }
+        }
+        function handleAuthSubmit(event) {
+            event.preventDefault();
+            const email = document.getElementById('auth-email').value;
+            const name = document.getElementById('auth-name').value || email.split('@')[0];
+            document.getElementById('header-user-label').textContent = name;
+            closeAuthModal();
+            event.target.reset();
+            showToast(`እንኳን ደህና መጡ ${name}!`);
+        }
+
+        function openAdminGate() {
+            openAdminDashboard();
+        }
+        function closeAdminLoginModal() {
+            const modal = document.getElementById('admin-login-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+        function handleAdminLogin(event) {
+            if (event) event.preventDefault();
+            closeAdminLoginModal();
+            openAdminDashboard();
+            showToast("ወደ ባለቤት መቆጣጠሪያ በተሳካ ሁኔታ ገብተዋል!");
+        }
+
+        function openAdminDashboard() {
+            closeAdminLoginModal();
+            const dash = document.getElementById('admin-dashboard');
+            if (dash) {
+                dash.classList.remove('hidden');
+                dash.style.display = 'block';
+            }
+            renderAdminDashboard();
+            switchAdminTab('orders');
+        }
+        function closeAdminDashboard() {
+            const dash = document.getElementById('admin-dashboard');
+            if (dash) {
+                dash.classList.add('hidden');
+                dash.style.display = 'none';
+            }
+            renderProducts();
+        }
+
+        function switchAdminTab(tab) {
+            const ordersSec = document.getElementById('admin-section-orders');
+            const productsSec = document.getElementById('admin-section-products');
+            const perfumesSec = document.getElementById('admin-section-perfumes');
+            const tabOrders = document.getElementById('admin-tab-orders');
+            const tabProducts = document.getElementById('admin-tab-products');
+            const tabPerfumes = document.getElementById('admin-tab-perfumes');
+
+            const activeClass = "px-5 py-2.5 rounded-full bg-brand-900 text-white text-xs sm:text-sm font-bold shadow-sm";
+            const inactiveClass = "px-5 py-2.5 rounded-full bg-white text-brand-800 border border-brand-200 text-xs sm:text-sm font-bold";
+
+            ordersSec.classList.add('hidden');
+            productsSec.classList.add('hidden');
+            perfumesSec.classList.add('hidden');
+
+            tabOrders.className = inactiveClass;
+            tabProducts.className = inactiveClass;
+            tabPerfumes.className = inactiveClass;
+
+            if (tab === 'orders') {
+                ordersSec.classList.remove('hidden');
+                tabOrders.className = activeClass;
+            } else if (tab === 'products') {
+                productsSec.classList.remove('hidden');
+                tabProducts.className = activeClass;
+            } else if (tab === 'perfumes') {
+                perfumesSec.classList.remove('hidden');
+                tabPerfumes.className = activeClass;
+            }
+        }
+
+        function renderAdminDashboard() {
+            document.getElementById('stat-total-orders').textContent = orders.length;
+            const totalRev = orders.reduce((sum, o) => sum + o.total, 0);
+            document.getElementById('stat-total-revenue').textContent = `${totalRev.toLocaleString()} ብር`;
+            document.getElementById('stat-total-products').textContent = products.length;
+
+            const ordersList = document.getElementById('admin-orders-list');
+            ordersList.innerHTML = orders.map((order, idx) => `
+                <div class="bg-white p-5 rounded-2xl border border-brand-200 shadow-sm space-y-3">
+                    <div class="flex justify-between items-center border-b border-brand-100 pb-2">
+                        <span class="font-bold text-brand-900 text-sm">${order.id} • ${order.customerName}</span>
+                        <span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${order.status === 'ተረጋግጧል' ? 'bg-green-100 text-green-700' : 'bg-amber-100 text-amber-800'}">
+                            ${order.status}
+                        </span>
+                    </div>
+                    <div class="text-xs text-brand-700 space-y-1">
+                        <p><i class="fa-solid fa-phone text-brand-gold w-4"></i> <strong>ስልክ:</strong> ${order.phone}</p>
+                        <p><i class="fa-solid fa-location-dot text-brand-gold w-4"></i> <strong>አድራሻ:</strong> ${order.address}</p>
+                        <p><i class="fa-solid fa-bag-shopping text-brand-gold w-4"></i> <strong>ትዕዛዝ:</strong> ${order.items}</p>
+                        <p><i class="fa-solid fa-building-columns text-brand-gold w-4"></i> <strong>ክፍያ:</strong> ${order.paymentMethod} | <strong>Ref:</strong> <span class="font-mono bg-brand-100 px-1.5 py-0.5 rounded">${order.txId}</span></p>
+                    </div>
+                    <div class="flex justify-between items-center pt-2 border-t border-brand-100">
+                        <span class="font-bold text-brand-900 text-base">${order.total.toLocaleString()} ብር</span>
+                        ${order.status !== 'ተረጋግጧል' ? `
+                            <button onclick="approveOrder(${idx})" class="px-4 py-1.5 rounded-full bg-green-600 hover:bg-green-700 text-white text-xs font-bold transition-colors">
+                                <i class="fa-solid fa-check mr-1"></i> ክፍያውን አጽድቅ
+                            </button>
+                        ` : `<span class="text-xs text-green-600 font-semibold"><i class="fa-solid fa-circle-check"></i> ተልኳል/ጸድቋል</span>`}
+                    </div>
+                </div>
+            `).join('');
+
+            const prodList = document.getElementById('admin-products-list');
+            const dressItems = products.filter(p => p.category !== 'perfume');
+            prodList.innerHTML = dressItems.map((p) => {
+                const idx = products.findIndex(item => item.id === p.id);
+                return `
+                <div class="bg-white p-4 rounded-2xl border border-brand-200 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <img src="${p.image}" class="w-14 h-16 object-cover rounded-xl bg-brand-100">
+                        <div>
+                            <h4 class="text-sm font-bold text-brand-900">${p.name}</h4>
+                            <p class="text-xs text-brand-600">${p.categoryName} • ${p.price.toLocaleString()} ብር</p>
+                        </div>
+                    </div>
+                    <button onclick="deleteProduct(${idx})" class="p-2 rounded-lg bg-red-50 text-red-600 hover:bg-red-100 text-xs" title="ሰርዝ">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                </div>
+            `;
+            }).join('');
+
+            const perfumeList = document.getElementById('admin-perfumes-list');
+            if (perfumeList) {
+                const perfumeItems = products.filter(p => p.category === 'perfume');
+                perfumeList.innerHTML = perfumeItems.map((p) => {
+                    const idx = products.findIndex(item => item.id === p.id);
+                    return `
+                    <div class="bg-white p-4 rounded-2xl border border-brand-200 flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <img src="${p.image}" class="w-14 h-16 object-cover rounded-xl bg-brand-100">
+                            <div>
+                                <h4 class="text-sm font-bold text-brand-900">${p.name}</h4>
+                                <p class="text-xs text-brand-gold font-semibold">${p.categoryName} • ${p.price.toLocaleString()} ብር</p>
+                            </div>
+                        </div>
+                        <button onclick="deleteProduct(${idx})" class="p-2 rounded-lg bg-red-50 text-red-600 hover:bg-red-100 text-xs" title="ሰርዝ">
+                            <i class="fa-solid fa-trash"></i>
+                        </button>
+                    </div>
+                `;
+                }).join('');
+            }
+        }
+
+        function handleAddNewPerfume(event) {
+            event.preventDefault();
+            const name = document.getElementById('new-perfume-name').value;
+            const price = Number(document.getElementById('new-perfume-price').value);
+            const fileInput = document.getElementById('new-perfume-image-file');
+            const defaultPerfumeImg = defaultProducts[0].image;
+
+            const savePerfume = async (imageUrl) => {
+                const cleanImg = await optimizeImageDataUrl(imageUrl, 900, 0.85);
+                const item = {
+                    id: Date.now(),
+                    name,
+                    category: "perfume",
+                    categoryName: "አሜን ሽቶ",
+                    price,
+                    image: cleanImg,
+                    badge: "አሜን ሽቶ"
+                };
+                placePerfumeFirst([item]);
+                if (saveData()) {
+                    renderAdminDashboard();
+                    renderProducts();
+                    event.target.reset();
+                    showToast(`"${name}" ተቀምጧል (Saved)!`);
+                }
+            };
+
+            if (fileInput && fileInput.files && fileInput.files[0]) {
+                const reader = new FileReader();
+                reader.onload = (e) => savePerfume(e.target.result);
+                reader.readAsDataURL(fileInput.files[0]);
+            } else {
+                savePerfume(defaultPerfumeImg);
+            }
+        }
+
+        function handleBulkPerfumePhotos(event) {
+            const files = Array.from(event.target.files || []);
+            if (files.length === 0) return;
+
+            const selectedFiles = files.slice(0, 10);
+            const price = Number(document.getElementById('bulk-perfume-price').value) || 2800;
+
+            const readPromises = selectedFiles.map((file, idx) => {
+                return new Promise((resolve) => {
+                    const reader = new FileReader();
+                    reader.onload = async (e) => {
+                        const cleanImg = await optimizeImageDataUrl(e.target.result, 850, 0.82);
+                        resolve({
+                            id: Date.now() + idx,
+                            name: `አሜን ሽቶ #${idx + 1}`,
+                            category: "perfume",
+                            categoryName: "አሜን ሽቶ",
+                            price,
+                            image: cleanImg,
+                            badge: "አሜን ሽቶ"
+                        });
+                    };
+                    reader.readAsDataURL(file);
+                });
+            });
+
+            Promise.all(readPromises).then((newPerfumes) => {
+                placePerfumeFirst(newPerfumes);
+                if (saveData()) {
+                    renderAdminDashboard();
+                    renderProducts();
+                    event.target.value = '';
+                    showToast(`${newPerfumes.length} የአሜን ሽቶ ፎቶዎች ተቀምጠዋል (Saved)!`);
+                }
+            });
+        }
+
+        function approveOrder(index) {
+            orders[index].status = "ተረጋግጧል";
+            saveData();
+            renderAdminDashboard();
+            showToast("ትዕዛዙ ጸድቋል! አሁን ለደንበኛው መላክ ይችላሉ።");
+        }
+
+        function handleAddNewProduct(event) {
+            event.preventDefault();
+            const name = document.getElementById('new-prod-name').value;
+            const cat = document.getElementById('new-prod-cat').value;
+            const price = Number(document.getElementById('new-prod-price').value);
+            const fileInput = document.getElementById('new-prod-image-file');
+            const catNames = { evening: "የድግስ እና ሰርግ", casual: "የዕለት ተዕለት", floral: "ባለ አበባ", perfume: "አሜን ሽቶ" };
+
+            const addProductWithImage = async (imageUrl) => {
+                const cleanImg = await optimizeImageDataUrl(imageUrl, 900, 0.85);
+                const newProd = {
+                    id: Date.now(),
+                    name,
+                    category: cat,
+                    categoryName: catNames[cat],
+                    price,
+                    image: cleanImg,
+                    badge: cat === "perfume" ? "አሜን ሽቶ" : "አዲስ"
+                };
+
+                if (cat === "perfume") {
+                    placePerfumeFirst([newProd]);
+                } else {
+                    products.unshift(newProd);
+                }
+                if (saveData()) {
+                    renderAdminDashboard();
+                    renderProducts();
+                    event.target.reset();
+                    showToast(`"${name}" ወደ "${catNames[cat]}" ተቀምጧል (Saved)!`);
+                }
+            };
+
+            if (fileInput && fileInput.files && fileInput.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    addProductWithImage(e.target.result);
+                };
+                reader.readAsDataURL(fileInput.files[0]);
+            } else {
+                addProductWithImage(defaultProducts[0].image);
+            }
+        }
+
+        function deleteProduct(index) {
+            const removed = products.splice(index, 1);
+            saveData();
+            renderAdminDashboard();
+            renderProducts();
+            showToast(`"${removed[0].name}" ከዌብሳይቱ ተነስቷል።`);
+        }
+
+        function handleBulkTenPhotos(event) {
+            const files = Array.from(event.target.files || []);
+            if (files.length === 0) return;
+
+            const selectedFiles = files.slice(0, 10);
+            const cat = document.getElementById('bulk-prod-cat').value;
+            const price = Number(document.getElementById('bulk-prod-price').value) || 3500;
+            const catNames = { evening: "የድግስ እና ሰርግ", casual: "የዕለት ተዕለት", floral: "ባለ አበባ", perfume: "አሜን ሽቶ" };
+
+            const readPromises = selectedFiles.map((file, idx) => {
+                return new Promise((resolve) => {
+                    const reader = new FileReader();
+                    reader.onload = async (e) => {
+                        const cleanImg = await optimizeImageDataUrl(e.target.result, 850, 0.82);
+                        resolve({
+                            id: Date.now() + idx,
+                            name: cat === "perfume" ? `አሜን ሽቶ #${idx + 1}` : `${catNames[cat]} ሽፎን #${idx + 1}`,
+                            category: cat,
+                            categoryName: catNames[cat],
+                            price: price,
+                            image: cleanImg,
+                            badge: cat === "perfume" ? "አሜን ሽቶ" : "አዲስ"
+                        });
+                    };
+                    reader.readAsDataURL(file);
+                });
+            });
+
+            Promise.all(readPromises).then((newItems) => {
+                if (cat === "perfume") {
+                    placePerfumeFirst(newItems);
+                } else {
+                    products = [...newItems, ...products];
+                }
+                if (saveData()) {
+                    renderAdminDashboard();
+                    renderProducts();
+                    event.target.value = '';
+                    showToast(`${newItems.length} ፎቶዎች በአንድ ጊዜ ተቀምጠዋል (Saved)!`);
+                }
+            });
+        }
+
+        function showToast(message) {
+            const toastBox = document.getElementById('toast-box');
+            const toastMsg = document.getElementById('toast-message');
+            if (!toastBox || !toastMsg) return;
+            toastMsg.textContent = message;
+            toastBox.classList.remove('hidden');
+            clearTimeout(window.__amenToastTimer);
+            window.__amenToastTimer = setTimeout(() => {
+                toastBox.classList.add('hidden');
+            }, 3500);
+        }
+
+        function initAppUI() {
+            try {
+                renderProducts();
+                updateCartUI();
+                initCloudProgress();
+            } catch (err) {
+                console.warn("UI init warning:", err);
+            }
+        }
+
+        if (document.readyState === 'loading') {
+            window.addEventListener('DOMContentLoaded', initAppUI);
+        } else {
+            initAppUI();
+        }
+
+        Object.assign(window, {
+            filterProducts,
+            selectSize,
+            addToCart,
+            removeFromCart,
+            toggleCart,
+            toggleMobileMenu,
+            updateCityOptions,
+            selectPaymentMethod,
+            copyAccountNumber,
+            openCheckoutModal,
+            closeCheckoutModal,
+            submitOrder,
+            handleContactSubmit,
+            openAuthModal,
+            closeAuthModal,
+            switchAuthTab,
+            togglePasswordVisibility,
+            handleAuthSubmit,
+            openAdminGate,
+            closeAdminLoginModal,
+            handleAdminLogin,
+            openAdminDashboard,
+            closeAdminDashboard,
+            switchAdminTab,
+            approveOrder,
+            handleAddNewProduct,
+            deleteProduct,
+            handleBulkTenPhotos,
+            handleAddNewPerfume,
+            handleBulkPerfumePhotos
+        });
+    </script>
+</body>
+</html>

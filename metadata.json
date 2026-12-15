@@ -1,0 +1,6 @@
+{
+  "name": "Veld Architecture",
+  "description": "Architectural practice and spatial design studio specializing in mass timber, adaptive reuse, and civic spaces in Copenhagen and Zurich.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
